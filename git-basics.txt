@@ -1,0 +1,4 @@
+* git is the most used version control system.
+* It helps programmers to collaborate together and track changes in code.
+* Commits are snapshots of the project and we can view them using "git log" command. 
+* Git status shows what's changed.
